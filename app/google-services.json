@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "892901266548",
+    "project_id": "todolisttmoneyapp",
+    "storage_bucket": "todolisttmoneyapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:892901266548:android:90c54bb3be35c9525d2d21",
+        "android_client_info": {
+          "package_name": "com.example.ToDoListApp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDka6MUVc5XVJ-Rc6XXzpa7LzhGJoAk910"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
